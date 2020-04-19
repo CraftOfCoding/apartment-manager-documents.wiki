@@ -1,0 +1,1 @@
+![Data models](https://github.com/CraftOfCoding/apartment-manager-documents/blob/master/ApartmentManger-DataModels.png)
