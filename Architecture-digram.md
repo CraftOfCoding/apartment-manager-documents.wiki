@@ -1,1 +1,1 @@
-Welcome to the apartment-manager-documents wiki!
+![ArchDiag](https://github.com/CraftOfCoding/apartment-manager-documents/blob/master/ApartmentManger-Architecture%20Diagram.png)
